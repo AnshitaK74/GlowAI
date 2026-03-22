@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:untitled4/ai%20first.dart';
+import 'package:untitled4/airoutine.dart';
+import 'package:untitled4/ingredients.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -31,7 +34,6 @@ class HomeScreen extends StatelessWidget {
               )
             ],
           ),
-
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
@@ -68,25 +70,20 @@ class HomeScreen extends StatelessWidget {
       body: Container(
         width: double.infinity,
         height: double.infinity,
-
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Color(0xFFFFE4EC),
-              Color(0xFFFFC1D6),
-              Color(0xFFFFE4EC),
+              Color(0xFFFFEEF2),
+              Color(0xFFFFD6E0),
             ],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
         ),
-
         child: SafeArea(
           child: Column(
             children: [
-
               const SizedBox(height: 10),
-
               Text(
                 "AI Skincare Advisor",
                 style: TextStyle(
@@ -95,14 +92,12 @@ class HomeScreen extends StatelessWidget {
                   color: Colors.pink.shade600,
                 ),
               ),
-
               const SizedBox(height: 10),
 
               // 🔥 FULL SCREEN PANELS
               Expanded(
                 child: Column(
                   children: [
-
                     buildPanel(
                       icon: Icons.science_outlined,
                       title: "Skin Ingredients",
@@ -111,7 +106,14 @@ class HomeScreen extends StatelessWidget {
                         Colors.pink.shade300,
                         Colors.pink.shade200,
                       ],
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => const SkinTypeScreen(),
+                          ),
+                        );
+                      },
                     ),
 
                     buildPanel(
@@ -122,7 +124,14 @@ class HomeScreen extends StatelessWidget {
                         Colors.pink.shade400,
                         Colors.pink.shade300,
                       ],
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => aifirst(), // replace ss() with your actual AI Routine screen
+                          ),
+                        );
+                      },
                     ),
 
                     buildPanel(
@@ -133,7 +142,14 @@ class HomeScreen extends StatelessWidget {
                         Colors.pink.shade200,
                         Colors.pink.shade100,
                       ],
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => const ss(), // replace ss() with your actual Reminders screen
+                          ),
+                        );
+                      },
                     ),
                   ],
                 ),
