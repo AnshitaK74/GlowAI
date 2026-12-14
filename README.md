@@ -19,4 +19,4 @@ Backend: FastApi
 
 Networking: HTTP Package
 
-[DEMO Video] : [https://drive.google.com/file/d/1pfnvy0GlnO1gdbqr9yp3ZIxLr6CrTLRk/view?usp=share_link]
+[DEMO Video] : [https://drive.google.com/file/d/1pwYo_47d3shUaNV5psSOfYmP7J83sv74/view?usp=sharing]
